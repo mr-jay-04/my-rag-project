@@ -18,13 +18,6 @@ cd RAG-QA-Bot
 pip install -r requirements.txt
 ```
 
-## Usage (local)
-Run the Streamlit app:
-```powershell
-& "C:/Users/Arghojit/AppData/Local/Programs/Python/Python313/python.exe" -m pip install -r requirements.txt
-& "C:/Users/Arghojit/AppData/Local/Programs/Python/Python313/python.exe" -m streamlit run chatbot_streamlit.py --server.port 8501
-```
-
 ## Project Structure
 ```
 RAG-QA Bot/
