@@ -1,7 +1,5 @@
 # RAG-QA Bot
 
-[(https://rag-app-bot-i6fvje4tuc4fu2urcmykpz.streamlit.app/)](https://rag-app-bot-i6fvje4tuc4fu2urcmykpz.streamlit.app//)
-
 ## Overview
 RAG-QA Bot is a question-answering system that uses Retrieval-Augmented Generation (RAG) to provide accurate, context-aware responses based on provided documents.
 
