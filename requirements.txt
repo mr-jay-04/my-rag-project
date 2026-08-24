@@ -1,0 +1,15 @@
+streamlit
+python-dotenv
+langchain-groq
+langchain-huggingface
+langchain-chroma
+langchain-community
+langchain-text-splitters
+chromadb
+onnxruntime
+huggingface-hub
+transformers
+gradio
+sentence-transformers
+protobuf>=4.23.0,<5
+pysqlite3-binary
